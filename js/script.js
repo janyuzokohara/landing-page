@@ -67,7 +67,3 @@ if (stickyHeader) {
     window.addEventListener("resize", updateHeaderHeight);
   }
 }
-<<<<<<< HEAD
-=======
-
->>>>>>> 7fcbfec7b23d57eef8e3eb60224d73aed8a7687c
