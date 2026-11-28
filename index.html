@@ -9,6 +9,7 @@
     <link rel="icon" type="image/png" href="assets/logo.png">
     <link rel="stylesheet" href="css/style.css">
     <script src="js/script.js" defer></script>
+    <script src="js/portfolio.js" defer></script>
 </head>
 
 <body>
@@ -51,29 +52,9 @@
                     aria-pressed="false">Arquitetura</button><button type="button" data-filter="programacao"
                     aria-pressed="false">Programação</button><button type="button" data-filter="pesquisa"
                     aria-pressed="false">Pesquisa</button></div>
-            <p id="portfolio-status" role="status">4 categorias</p>
-            <div class="grid portfolio-grid">
-                <article data-category="engenharia"><span class="symbol" aria-hidden="true">◇</span>
-                    <h3>Engenharia</h3>
-                    <p>Projetos e soluções técnicas.</p>
-                    <p class="project-placeholder">Projetos a serem adicionados.</p>
-                </article>
-                <article data-category="arquitetura"><span class="symbol" aria-hidden="true">⌘</span>
-                    <h3>Arquitetura</h3>
-                    <p>Design e funcionalidade.</p>
-                    <p class="project-placeholder">Projetos a serem adicionados.</p>
-                </article>
-                <article data-category="programacao"><span class="symbol" aria-hidden="true">&lt;/&gt;</span>
-                    <h3>Programação</h3>
-                    <p>Software e automação.</p>
-                    <p class="project-placeholder">Projetos a serem adicionados.</p>
-                </article>
-                <article data-category="pesquisa"><span class="symbol" aria-hidden="true">◎</span>
-                    <h3>Pesquisa</h3>
-                    <p>Ciência e inovação.</p>
-                    <p class="project-placeholder">Projetos a serem adicionados.</p>
-                </article>
-            </div>
+            <p id="portfolio-status" role="status">Carregando projetos…</p>
+            <div class="grid portfolio-grid" id="project-grid"></div><noscript>Ative JavaScript para visualizar os
+                projetos.</noscript>
         </section>
         <section class="section contact" id="contato">
             <h2>Vamos criar algo juntos?</h2>

@@ -425,3 +425,28 @@ footer {
 #portfolio .project-placeholder {
   min-height: 100px;
 }
+
+.project-cover,
+.detail-gallery img {
+  width: 100%;
+  aspect-ratio: 3/2;
+  object-fit: cover;
+  border-radius: 8px;
+  display: block;
+}
+.project-detail {
+  text-align: left;
+}
+.project-detail h1 {
+  font-size: clamp(32px, 6vw, 64px);
+}
+.detail-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  gap: 20px;
+}
+.portfolio-grid .tag {
+  letter-spacing: 1px;
+  font-size: 11px;
+  text-transform: uppercase;
+}

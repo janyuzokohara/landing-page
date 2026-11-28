@@ -1,0 +1,85 @@
+[
+  {
+    "slug": "residencia-contemporanea",
+    "title": "Residência contemporânea",
+    "category": "arquitetura",
+    "year": 2026,
+    "description": "Estudo conceitual de uma residência com integração entre espaços internos e externos.",
+    "methodology": "Estudo de implantação, volumetria e iluminação natural.",
+    "technologies": [
+      "Revit",
+      "AutoCAD",
+      "BIM"
+    ],
+    "cover": "assets/projects/residencia-contemporanea-1.svg",
+    "gallery": [
+      "assets/projects/residencia-contemporanea-1.svg",
+      "assets/projects/residencia-contemporanea-2.svg"
+    ],
+    "featured": true,
+    "published": true,
+    "demo": true
+  },
+  {
+    "slug": "modelagem-estrutural",
+    "title": "Modelagem estrutural BIM",
+    "category": "engenharia",
+    "year": 2026,
+    "description": "Estudo ilustrativo de uma estrutura modular.",
+    "methodology": "Definição de eixos, organização dos elementos e revisão de interferências.",
+    "technologies": [
+      "BIM",
+      "Revit",
+      "IFC"
+    ],
+    "cover": "assets/projects/modelagem-estrutural-1.svg",
+    "gallery": [
+      "assets/projects/modelagem-estrutural-1.svg",
+      "assets/projects/modelagem-estrutural-2.svg"
+    ],
+    "featured": true,
+    "published": true,
+    "demo": true
+  },
+  {
+    "slug": "sistema-de-gestao",
+    "title": "Sistema de gestão",
+    "category": "programacao",
+    "year": 2026,
+    "description": "Conceito de painel para acompanhamento de projetos e indicadores.",
+    "methodology": "Modelagem de dados, prototipação e definição de fluxos.",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "cover": "assets/projects/sistema-de-gestao-1.svg",
+    "gallery": [
+      "assets/projects/sistema-de-gestao-1.svg",
+      "assets/projects/sistema-de-gestao-2.svg"
+    ],
+    "featured": true,
+    "published": true,
+    "demo": true
+  },
+  {
+    "slug": "modelagem-computacional",
+    "title": "Modelagem computacional paramétrica",
+    "category": "pesquisa",
+    "year": 2026,
+    "description": "Exploração de geometrias geradas por parâmetros.",
+    "methodology": "Definição de parâmetros, geração de variantes e comparação geométrica.",
+    "technologies": [
+      "Python",
+      "Geometria computacional"
+    ],
+    "cover": "assets/projects/modelagem-computacional-1.svg",
+    "gallery": [
+      "assets/projects/modelagem-computacional-1.svg",
+      "assets/projects/modelagem-computacional-2.svg"
+    ],
+    "featured": true,
+    "published": true,
+    "demo": true
+  }
+]
