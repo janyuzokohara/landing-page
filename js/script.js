@@ -45,3 +45,15 @@ if (stickyHeader) {
         window.addEventListener('resize', updateHeaderHeight);
     }
 }
+
+const filters = document.querySelectorAll('[data-filter]');
+const projects = document.querySelectorAll('[data-category]');
+filters.forEach(button => button.addEventListener('click', () => {
+  filters.forEach(b => b.setAttribute('aria-pressed', String(b === button)));
+  let count = 0;
+  projects.forEach(project => {
+    project.hidden = button.dataset.filter !== 'todos' && project.dataset.category !== button.dataset.filter;
+    if (!project.hidden) count++;
+  });
+  document.querySelector('#portfolio-status').textContent = count + (count === 1 ? ' categoria' : ' categorias');
+}));
