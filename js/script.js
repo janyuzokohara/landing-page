@@ -1,5 +1,6 @@
 "use strict";
-const WHATSAPP = "";
+
+const WHATSAPP = "5521983510188";
 const root = document.documentElement;
 const theme = document.querySelector("#theme");
 let savedTheme;
@@ -7,13 +8,13 @@ try {
   savedTheme = localStorage.getItem("theme");
 } catch (_) {}
 function applyTheme(light) {
-  root.classList.toggle("light", light);
+  root.classList.toggle("dark", !light);
   theme.textContent = light ? "☾" : "☀";
-  theme.setAttribute("aria-pressed", String(light));
+  theme.setAttribute("aria-pressed", String(!light));
 }
-applyTheme(savedTheme === "light");
+applyTheme(savedTheme !== "dark");
 theme.addEventListener("click", () => {
-  const light = !root.classList.contains("light");
+  const light = root.classList.contains("dark");
   applyTheme(light);
   try {
     localStorage.setItem("theme", light ? "light" : "dark");
@@ -50,3 +51,20 @@ document.querySelector("#whatsapp").addEventListener("click", () => {
     "noopener,noreferrer",
   );
 });
+
+const stickyHeader = document.querySelector(".header");
+if (stickyHeader) {
+  const updateHeaderHeight = () => {
+    document.documentElement.style.setProperty(
+      "--header-height",
+      `${stickyHeader.offsetHeight}px`,
+    );
+  };
+  updateHeaderHeight();
+  if ("ResizeObserver" in window) {
+    new ResizeObserver(updateHeaderHeight).observe(stickyHeader);
+  } else {
+    window.addEventListener("resize", updateHeaderHeight);
+  }
+}
+
